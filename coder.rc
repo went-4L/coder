@@ -1,0 +1,27 @@
+1 VERSIONINFO
+FILEVERSION 3,0,1,0
+PRODUCTVERSION 3,0,1,0
+{
+	BLOCK "VarFileInfo"
+	{
+		VALUE "Translation", 0x804,0x0		
+	}
+	
+	BLOCK "StringFileInfo"
+	{
+		BLOCK "040904B0"
+		{
+			VALUE	"Comments","编码解码工具3.0.1(Written By went)\0"						
+			VALUE	"FileDescription","coder 编解码工具(Written By went)\0"		
+			VALUE	"FileVersion","Build 3.0.1\0"						
+			VALUE	"LegalCopyright","Copyright went\0"				
+			VALUE	"OriginalFilename","coder.exe\0"			
+			VALUE	"PrivateBuild","Build 3.0.1\0"					
+			VALUE	"ProductName","coder\0"					
+			VALUE	"ProductVersion","Build 3.0.1\0"				
+			VALUE	"SpecialBuild","none\0"
+		}
+	}
+
+}
+
